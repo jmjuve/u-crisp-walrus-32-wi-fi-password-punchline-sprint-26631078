@@ -1,6 +1,13 @@
+#!/usr/bin/env python3
+"""Wi-Fi Password Punchline Sprint: one Wi-Fi password one-liner.
+
+Writes the entry to /output/entry.txt and prints it to stdout.
+"""
+
 import os
 
-ENTRY = "The Wi-Fi password is 'hunter2' \u2014 it shows up as *******, so technically nobody has ever seen it, not even me."
+ENTRY = "The Wi-Fi password is 'hunter2' — it shows up as *******, so "
+ENTRY += "technically nobody has ever seen it, not even me."
 
 
 def main():
